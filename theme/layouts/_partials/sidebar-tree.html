@@ -172,7 +172,7 @@
         {{- $s.LinkTitle -}}
       </span></a>
     {{- end -}}
-    {{ if $withChild -}}
+    {{ if and $withChild (lt $ulNr 1) -}}
     {{ $ulNr := add $ulNr 1 }}
     <ul class="ul-{{ $ulNr }}{{ if (gt $ulNr 1)}} foldable{{end}}">
       {{ range $pages -}}
